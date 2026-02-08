@@ -1,0 +1,1 @@
+pyinstaller -F -w --name "驾照理论答题软件" --add-data "judge_images:judge_images" --add-data "choice_images:choice_images" main.py
